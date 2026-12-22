@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тетрадь — личный блокнот</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg width="32" height="34" viewBox="0 0 32 34" fill="none" aria-hidden="true">
+        <rect x="4" y="2" width="26" height="30" rx="5" fill="#17604c"/>
+        <path d="M2 9h6M2 17h6M2 25h6" stroke="#94b7a3" stroke-width="3" stroke-linecap="round"/>
+        <path d="M15 10h9M15 15h6" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      </svg>Тетрадь
+    </div>
+    <span>Личный блокнот</span>
+  </header>
+  <main>
+    <!-- Измени текст между тегами h1 для демонстрации CI/CD -->
+    <h1>Мои заметки</h1>
+    <div class="layout">
+      <section class="new-note">
+        <h2>Новая заметка</h2>
+        <form>
+          <label for="title">Заголовок</label>
+          <input id="title" type="text" placeholder="Например, лабораторная № 2" required maxlength="90">
+          <label for="body">Текст</label>
+          <textarea id="body" placeholder="Что нужно запомнить?" required maxlength="3000" rows="4"></textarea>
+          <label for="category">Категория</label>
+          <select id="category" required></select>
+          <button type="submit" disabled>Добавить заметку</button>
+        </form>
+      </section>
+      <section class="note-display" aria-label="Список заметок">
+        <div class="toolbar">
+          <input type="search" id="search" placeholder="Поиск по заметкам" aria-label="Поиск по заметкам">
+          <select id="filter" aria-label="Отбор по категории"><option value="">Все категории</option></select>
+        </div>
+        <p id="status" role="status">Открываем блокнот…</p>
+        <ul></ul>
+        <div id="empty" hidden>
+          <svg width="120" height="90" viewBox="0 0 120 90" fill="none" aria-hidden="true">
+            <rect x="29" y="12" width="55" height="67" rx="5" fill="#dfebe1" transform="rotate(-12 56 46)"/>
+            <g transform="rotate(8 65 46)" stroke="#27664e" stroke-width="2.4" stroke-linecap="round">
+              <rect x="39" y="9" width="53" height="68" rx="5" fill="#fffdf8"/>
+              <path d="M50 25h29M50 35h24M50 45h15"/>
+              <path d="M67 64l3-10 23-25 7 6-24 25z" fill="#ffce73"/>
+            </g>
+          </svg>
+          <h2>Здесь появятся ваши заметки</h2>
+          <p>Заполните форму и нажмите «Добавить заметку».</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer>Заметки хранятся только в этом браузере на этом устройстве.</footer>
+</body>
+</html>
