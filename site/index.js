@@ -13,7 +13,7 @@ let db;
 let categories = new Map();
 let notes = [];
 
-const openRequest = window.indexedDB.open('tetrad_notes_ci', 1);
+const openRequest = window.indexedDB.open('tetrad_notes_ci', 2);
 openRequest.addEventListener('error', () => {
   message.textContent = 'Не удалось открыть IndexedDB. Разрешите хранение данных сайта.';
 });
