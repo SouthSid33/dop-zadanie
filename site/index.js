@@ -28,6 +28,7 @@ openRequest.addEventListener('upgradeneeded', e => {
   groups.add({id: 1, name: 'Учёба'});
   groups.add({id: 2, name: 'Личное'});
   groups.add({id: 3, name: 'Идеи'});
+  groups.add({id: 4, name: 'Данила'});
 });
 
 openRequest.addEventListener('success', () => {
